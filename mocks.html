@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Three directions</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:wght@400;600&family=Barlow+Condensed:wght@500;700;800&family=Inter+Tight:wght@400;600;800&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1b1b1d;padding:28px;font-family:'Inter Tight',sans-serif;display:grid;gap:34px;max-width:1100px;margin:auto}
+.lab{color:#fff;font:600 17px 'Inter Tight';margin-bottom:10px}.lab span{color:#9a9aa2;font-weight:400}
+.f{aspect-ratio:16/9;border-radius:14px;overflow:hidden;position:relative}
+
+/* A newspaper */
+.a{background:#f4efe3;color:#15130f;padding:3.2% 4.5%;font-family:'Source Serif 4',serif}
+.a .top{display:flex;justify-content:space-between;font:400 11px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid #15130f;padding-bottom:6px}
+.a h1{font:900 clamp(30px,6.4vw,72px)/1 'Playfair Display';text-align:center;letter-spacing:-.01em;padding:10px 0 8px;border-bottom:4px double #15130f}
+.a .g{display:grid;grid-template-columns:1.7fr 1fr;gap:4%;margin-top:14px}
+.a .k{font:400 10px 'DM Mono';letter-spacing:.16em;color:#b3261a;text-transform:uppercase}
+.a h2{font:900 clamp(20px,3.9vw,44px)/1.02 'Playfair Display';margin:6px 0 10px}
+.a p{font-size:clamp(10px,1.35vw,15px);line-height:1.45;columns:2;column-gap:18px;text-align:justify}
+.a p::first-letter{font:900 3.1em/.8 'Playfair Display';float:left;padding:4px 6px 0 0}
+.a .s{border-left:1px solid #15130f;padding-left:8%}
+.a .s h3{font:700 clamp(13px,1.9vw,21px)/1.1 'Playfair Display';margin:4px 0 10px;padding-bottom:10px;border-bottom:1px solid #c9c0ac}
+.a .s h3 i{font-weight:700}
+
+/* B cricket */
+.b{background:radial-gradient(90% 70% at 50% 115%,#1f8a4c 0,#0d5a33 38%,#061a2c 72%,#03101d);color:#fff;font-family:'Barlow Condensed',sans-serif;padding:4% 5%}
+.b .lt{position:absolute;top:0;width:26%;height:60%;background:radial-gradient(closest-side,rgba(255,244,200,.55),transparent);filter:blur(6px)}
+.b .k{font:700 clamp(11px,1.5vw,17px) 'Barlow Condensed';letter-spacing:.3em;color:#ffd447;text-transform:uppercase;position:relative}
+.b h1{font:800 clamp(40px,9.6vw,112px)/.86 'Barlow Condensed';text-transform:uppercase;letter-spacing:-.01em;margin-top:8px;position:relative}
+.b h1 em{font-style:normal;color:#ffd447}
+.b .sub{font:500 clamp(13px,1.9vw,22px) 'Barlow Condensed';color:#cfe6d8;margin-top:10px;max-width:46%;position:relative;line-height:1.25}
+.b .bd{position:absolute;right:5%;top:17%;width:36%;background:#04101c;border:2px solid #ffd447;border-radius:8px;padding:3% 3.4%;font-size:clamp(11px,1.6vw,19px)}
+.b .bd h4{font:700 .8em 'Barlow Condensed';letter-spacing:.24em;color:#ffd447;margin-bottom:8px}
+.b .bd div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #16314a;letter-spacing:.04em;text-transform:uppercase}
+.b .bd b{color:#ffd447}
+.b .ov{position:absolute;left:5%;bottom:6%;display:flex;gap:7px}
+.b .ov span{width:clamp(20px,3.3vw,38px);aspect-ratio:1;border-radius:50%;background:#fff;color:#0d5a33;display:grid;place-items:center;font:800 clamp(9px,1.3vw,15px) 'Barlow Condensed'}
+.b .ov span.w{background:#e4391f;color:#fff}.b .ov span.n{background:#0b1a33;color:#ffd447;border:2px solid #ffd447}
+
+/* C keynote */
+.c{background:#fff;color:#0b0b0c;display:grid;place-items:center;text-align:center}
+.c .in{width:86%}
+.c .k{font:600 clamp(11px,1.5vw,17px) 'Inter Tight';color:#0a6cff}
+.c h1{font:800 clamp(36px,8.4vw,98px)/.98 'Inter Tight';letter-spacing:-.045em;margin:10px 0 14px}
+.c h1 span{background:linear-gradient(90deg,#0a6cff,#b14bff 55%,#ff4d6d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.c p{font-size:clamp(12px,1.9vw,22px);color:#6b6b72;max-width:30em;margin:auto;line-height:1.35}
+.c .t{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:5%}
+.c .t div{background:#f4f4f6;border-radius:14px;padding:12% 8%;text-align:left;font:600 clamp(10px,1.35vw,15px)/1.2 'Inter Tight'}
+.c .t small{display:block;color:#8b8b93;font-weight:400;margin-bottom:6px}
+.c .t div.d{background:#0b0b0c;color:#fff}
+</style></head><body>
+
+<div><div class="lab">Option A · The 2026 Times <span>— the year as a newspaper: every piece of work is a headline</span></div>
+<div class="f a"><div class="top"><span>Vol. 2026 · No. 352</span><span>Consumer Ordering edition</span><span>Friday 18 December</span></div>
+<h1>The 2026 Times</h1>
+<div class="g"><div><div class="k">Late edition · Saturday 10 October</div><h2>Safari stops taking orders. Fixed before Sunday breakfast.</h2><p>Customers on Safari were left staring at a spinner late on Saturday night. By 22:31 the cause was known: the menu was being saved twice. A fix for four live lines followed within the hour, and release requests were raised at 09:29 the next morning.</p></div>
+<div class="s"><div class="k">Features</div><h3>Menu V4 puts every store on one menu</h3><div class="k">Sport</div><h3>Predict &amp; Win is live in time for kick-off</h3><div class="k">Night desk</div><h3><i>33 nights, 9 Saturdays, 6 Sundays</i></h3></div></div></div></div>
+
+<div><div class="lab">Option B · The 2026 Innings <span>— the year as a cricket match that goes on under lights</span></div>
+<div class="f b"><div class="lt" style="left:-4%"></div><div class="lt" style="right:-4%"></div>
+<div class="k">Season 2026 · Consumer Ordering XI</div><h1>The 2026<br><em>innings.</em></h1>
+<div class="sub">Twelve overs, one for each month. Powerplay, a collapse on a Saturday night in October, and a finish under lights.</div>
+<div class="bd"><h4>SCOREBOARD · OVER 10 · OCTOBER</h4><div><span>Multi-menu cart</span><b>SHIPPED</b></div><div><span>Safari incident</span><b>SAVED</b></div><div><span>Menu V4 pre-order</span><b>SHIPPED</b></div><div><span>Played under lights</span><b>4 NIGHTS</b></div></div>
+<div class="ov"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span class="w">O</span><span class="n">N</span><span class="n">D</span></div></div></div>
+
+<div><div class="lab">Option C · Manoj 2026, the keynote <span>— clean white product-launch style, one big idea per screen</span></div>
+<div class="f c"><div class="in"><div class="k">Introducing the year</div><h1>Built it. Fixed it.<br><span>Shipped it.</span></h1><p>One engineer, three jobs, twelve months. Here is everything that went out of the door in 2026.</p>
+<div class="t"><div><small>February</small>Menu V4</div><div><small>June</small>Predict &amp; Win</div><div class="d"><small>October</small>The Safari weekend</div><div><small>December</small>Basket V2</div></div></div></div></div>
+</body></html>

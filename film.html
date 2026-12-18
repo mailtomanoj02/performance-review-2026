@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Order #2026: film</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(70% 60% at 20% 0%,#1a1440 0,#07070a 60%);color:#f5f5f7;font-family:'Inter Tight',sans-serif}
+#nightbg{position:absolute;inset:0;background:#000;opacity:0}
+canvas{position:absolute;inset:0}
+#trk{position:absolute;left:140px;right:140px;top:64px;height:70px}
+#trk .ln{position:absolute;left:20px;right:20px;top:14px;height:6px;background:#2a2a31;border-radius:6px}
+#trk .fl{position:absolute;left:20px;top:14px;height:6px;background:linear-gradient(90deg,#4c9aff,#c06bff 55%,#ff5f7e);border-radius:6px}
+#trk .st{position:absolute;top:0;width:240px;margin-left:-120px;text-align:center;font:600 20px 'Inter Tight',sans-serif;color:#55555f}
+#trk .st i{display:block;width:34px;height:34px;border-radius:50%;border:5px solid #2a2a31;background:#07070a;margin:0 auto 12px}
+#trk .st.ok{color:#f5f5f7}#trk .st.ok i{background:#0a9a55;border-color:#0a9a55}
+#trk .st.now{color:#5aa2ff}#trk .st.now i{border-color:#5aa2ff;background:#07070a}
+#rider{position:absolute;top:5px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:#fff;border:6px solid #ff4d6d;box-shadow:0 6px 18px rgba(255,77,109,.5)}
+.night #trk .st{color:#48484a}.night #trk .st.ok,.night #trk .st.now{color:#f5f5f7}.night #trk .ln{background:#2c2c2e}.night #trk .st i{background:#000;border-color:#2c2c2e}
+#chip{position:absolute;left:140px;top:250px;font:600 26px 'Inter Tight',sans-serif;color:#5aa2ff}
+#title{position:absolute;left:136px;top:300px;width:820px;font-weight:800;font-size:118px;line-height:.96;letter-spacing:-.05em}
+#title em{font-style:normal;background:linear-gradient(90deg,#4c9aff,#c06bff 55%,#ff5f7e);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-right:.06em}
+#bill{position:absolute;left:1010px;top:226px;width:770px;background:#15151a;border:2px solid #2a2a31;border-radius:44px;padding:36px 42px 24px;font:600 27px/1.3 'Inter Tight',sans-serif}
+#bill h4{font:600 20px 'Inter Tight',sans-serif;color:#a1a1a6;padding-bottom:14px}
+#bill .r{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:13px 0;border-top:2px solid #2a2a31}
+#bill .r b{flex:none;font-size:20px;font-weight:600;color:#3ddc84;background:rgba(61,220,132,.14);padding:6px 16px;border-radius:99px;white-space:nowrap}
+#bill .r.bad b{color:#ff6b61;background:rgba(255,107,97,.15)}
+#bill .r.t{justify-content:flex-start}
+#bill .r.t span{flex:none;width:110px;font-weight:800;color:#5aa2ff}
+#cap{position:absolute;left:160px;right:160px;bottom:60px;text-align:center;font-size:36px;font-weight:500;line-height:1.3;letter-spacing:-.01em;color:#a1a1a6}
+.night #cap{color:#a1a1a6}.night #title{color:#f5f5f7}
+#cnt{position:absolute;left:990px;top:300px;display:flex;gap:70px}
+#cnt span{display:block}
+#cnt div{color:#a1a1a6;font:600 26px 'Inter Tight',sans-serif}
+#cnt b{display:block;font-weight:800;font-size:270px;line-height:.9;letter-spacing:-.06em;background:linear-gradient(90deg,#4c9aff,#c06bff 55%,#ff5f7e);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;padding-right:14px}
+#stamp{position:absolute;left:1110px;top:350px;font:800 96px 'Inter Tight',sans-serif;letter-spacing:-.04em;color:#fff;background:#0a9a55;border-radius:999px;padding:22px 64px}
+#stars{position:absolute;left:1120px;top:600px;font-size:120px;letter-spacing:14px;color:#2a2a31}
+#stars span.f{color:#ffb800}
+#who{position:absolute;left:140px;top:800px;font:500 26px 'Inter Tight',sans-serif;color:#a1a1a6}
+#credit{position:absolute;right:40px;bottom:14px;font:400 13px 'Inter Tight',sans-serif;color:#55555f}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="nightbg"></div><canvas id="sky" width="1920" height="1080"></canvas>
+  <div id="trk"><div class="ln"></div><div class="fl" id="fl"></div><div id="rider"></div></div>
+  <div id="chip"></div><div id="title"></div>
+  <div id="bill"></div>
+  <div id="cnt"><div><b id="c1">0</b><span id="l1"></span></div><div><b id="c2">0</b><span id="l2"></span></div><div><b id="c3">0</b><span id="l3"></span></div></div>
+  <div id="stamp">DELIVERED</div><div id="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+  <div id="who">Manoj Sundaramoorthi · Consumer Ordering, apps and web · Foodhub</div>
+  <div id="cap"></div>
+  <div id="credit">Music: "Carefree" by Kevin MacLeod (incompetech.com), CC BY 4.0 · Voice: Kokoro</div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),eo=p=>1-Math.pow(1-cl(p),4);
+const STEPS=['Received','Preparing','Quality check','Out for delivery','Delivered'];
+const S={
+ intro:{step:-1,chip:'Order #2026',title:'One year, told as <em>an order.</em>',h:'The journey',items:[['Received','January'],['Prepared','Feb to Dec'],['Checked','all year'],['Sent out','from July'],['Delivered','18 Dec']],cap:['Every order in our app makes the same journey.','Received. Prepared. Checked. Sent out. Delivered.','My 2026 did too.']},
+ received:{step:0,chip:'1 · Order received · January',title:'It started with people being <em>thrown out.</em>',h:'On the ticket',items:[['Unexpected logout traced and fixed','done'],['Web and app','done'],['Session logging added','done'],['App-kill and resume issue','done']],cap:['January. The order comes in.','Customers were being logged out for no reason.','I found the cause, and fixed it, on web and app.']},
+ menu:{step:1,chip:'2 · Preparing · February to April',title:'Then the kitchen <em>got busy.</em>',h:'Menu V4',items:[['New menu system for web','live'],['Then the app','live'],['Menus that switch by time of day','live'],['Group ordering and reorder','live'],['Rebuilt in April: one structure','live']],cap:['Then the kitchen got busy.','Menu V4: one menu system for every store,','with menus that switch by time of day.']},
+ game:{step:1,chip:'2 · Preparing · June to October',title:'A game, and times <em>that are real.</em>',h:'Prepared',items:[['Predict & Win: prediction hub','live'],['On web and app, in time','live'],['Prep-time aware pre-orders','live'],['Later shifts and later days','live'],['Only menus open at the order time','live']],cap:['Predict & Win, a prediction game, live in time for the tournament.','And pre-orders that respect the kitchen,','so customers only see times that are real.']},
+ more:{step:1,chip:'2 · Preparing · July to December',title:'And the rest <em>of the menu.</em>',h:'Also prepared',items:[['Franchise app: splash, video banners','live'],['Basket V2: basket + checkout','in test'],['Wallet redesign','in test'],['Menu polish, about 30 items','in test'],['Multi-menu cart checks','live'],['Minimum order for pickup','live'],['Order number on receipts','live'],['Nearest takeaway on launch','live'],['Second language for modifiers','in test'],['Gallery, tab bar, pay-by-link','in test']],cap:['A franchise app with its own face.','Basket and checkout, merged into one screen.','A redesigned wallet. And fourteen smaller features in between.']},
+ hidden:{step:1,chip:'2 · Preparing · behind the pass',title:'The work <em>nobody sees.</em>',h:'Behind the pass',items:[['Storage saved once, not twice','in test'],['Login session only when needed','live'],['Payment token out of the logs','live'],['Fake-order bypass','closed'],['iOS 27 fixes on five app lines','done'],['Store-level styling system','in review'],['Rendering speed-up','in review'],['Analytics for the top 50 sites','done'],['Test coverage drive, build skill','done'],['Framework upgrade groundwork','in review']],cap:['Behind the pass, the work nobody sees.','Storage that saves once instead of twice. Fewer calls at start-up.','Payment tokens out of the logs.','And five app lines building again after the iOS 27 change.']},
+ safari:{step:2,chip:'3 · Quality check · 10 October',title:'Safari stopped <em>taking orders.</em>',h:'Saturday night to Sunday morning',t:1,items:[['22:16','Orders blocked on Safari'],['22:31','Cause found'],['22:58','Fix ready for four live lines'],['23:54','Test release published'],['00:19','Second fix: no basket lost'],['09:29','Release requests raised']],cap:['Quality check. One Saturday night in October, Safari stopped taking orders.','By Sunday morning it was fixed, released,','and the cause was on its way out for good.']},
+ blockers:{step:2,chip:'3 · Quality check · all year',title:'Seventeen <em>blockers.</em>',h:'Caught at the pass',items:[['Blank screen on a menu category','same day'],['Blank app after adding an item','fixed'],['Apple Pay froze the page','fixed'],['Add-ons could be skipped','fixed'],['Social login, wrong page','01:40'],['Franchise client: about 20 fixes','stable'],['Payment redesign','sent back','bad']],cap:['Seventeen blocker-level problems came to me this year.','Blank menus. Frozen payments.','And a franchise client made stable in five weeks.']},
+ grow:{step:3,chip:'4 · Out for delivery · the job grew',title:'One job <em>became three.</em>',h:'How the role grew',t:1,items:[['Jan','Developer'],['Jul','+ Release owner'],['Aug','+ Reviewer for the team'],['Oct','+ First call for incidents'],['Nov','+ Films for marketing']],cap:['Then the job grew.','By July, I was also the release owner.','By August, most of the team\'s code came past me for review.']},
+ numbers:{step:4,chip:'The year in numbers',title:'What it <em>adds up to.</em>',counts:[[222,'days on record'],[620,'release builds'],[473,'tickets closed']],ct:[1.4,4.6,7.2],cs:128,cap:['The year in numbers.','Two hundred and twenty-two days of work on record.','Six hundred and twenty release builds.','Four hundred and seventy-three tickets closed.']},
+ release:{step:3,chip:'4 · Out for delivery · from July',title:'Someone has <em>to deliver.</em>',h:'Out of the door',items:[['Web release owner','73 days'],['Release requests, every live group','all year'],['App versions prepared','6'],['Updates targeted to one store','live'],['Apps automation: store uploads','fixed'],['Apps automation: signing','fixed'],['Apps automation: splash assets','added']],cap:['Out for delivery. I owned the web releases,','on seventy-three days of the year.','I made updates reach a single store.','And I supported customer apps automation, the pipeline that sends every app to the stores.']},
+ others:{step:3,chip:'4 · Out for delivery · other people\'s orders',title:'Not my order <em>at all.</em>',h:'For someone else\'s table',items:[['Code reviewed for colleagues','25 people'],['Promo films','8'],['Website pages rebuilt in 3D','2'],['Product page prototypes','14'],['Access and onboarding requests','raised']],cap:['Some of it was not my order at all.','Code reviews for twenty-five colleagues.','Eight promo films, and two website pages, for marketing.']},
+ night:{step:3,night:1,counts:[[33,'nights'],[9,'Saturdays'],[6,'Sundays']],ct:[1.6,2.9,3.9],chip:'4 · Out for delivery · after closing time',title:'Some deliveries happen <em>at night.</em>',cap:['And some deliveries happen at night.','Thirty-three nights. Nine Saturdays. Six Sundays.','On record.']},
+ end:{step:4,chip:'5 · Delivered · 18 December',title:'Order #2026, <em>delivered.</em>',cap:['Order 2026: delivered.','Next year, I am ready for a bigger order.']}
+};
+const rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(5);
+const ST=[...Array(220)].map((_,i)=>({x:rnd()*1920,y:rnd()*1080,r:i<33?4:rnd()*1.6+.4,p:rnd()*6,w:i<33}));
+const sx=$('#sky').getContext('2d');
+let T=[],cur='';
+const trk=$('#trk');STEPS.forEach((s,i)=>{const d=document.createElement('div');d.className='st';d.style.left=(20+(1640)*i/4)+'px';d.innerHTML='<i></i>'+s;trk.appendChild(d)});
+const sts=[...document.querySelectorAll('.st')];
+
+window.renderAt=function(t){
+  let seg=T[0];for(const s of T)if(t>=s.a)seg=s;const sc=S[seg.id],u=cl((t-seg.a)/(seg.b-seg.a)),lt=t-seg.a,rem=seg.b-t;
+  if(cur!==seg.id){cur=seg.id;$('#chip').textContent=sc.chip;$('#title').innerHTML=sc.title;$('#bill').innerHTML=sc.items?`<h4>${sc.h}</h4>`+sc.items.map(i=>`<div class="r${sc.t?' t':''}${i[2]?' bad':''}"><span>${i[0]}</span>${sc.t?`<em style="font-style:normal">${i[1]}</em>`:`<b>${i[1]}</b>`}</div>`).join(''):''}
+  const fade=cl(lt/.5)*cl(rem/.35+.0);const fo=seg.id==='end'?cl(lt/.5):fade;
+  const night=sc.night?cl(lt/.8)*cl(rem/.6):0;$('#nightbg').style.opacity=night;$('#stage').classList.toggle('night',night>.5);
+  $('#chip').style.opacity=fo;$('#title').style.opacity=fo;$('#title').style.transform=`translateY(${(1-eo(lt/.9))*60}px)`;
+  const bill=$('#bill');bill.style.display=sc.items?'block':'none';if(sc.items){bill.style.opacity=fo;bill.style.transform=`translateY(${(1-eo(lt/.8))*90}px) `;const rows=bill.querySelectorAll('.r'),span=(seg.b-seg.a)*.72;rows.forEach((r,i)=>{const q=eo((lt-.7-i*span/rows.length)/.5);r.style.opacity=q;r.style.transform=`translateX(${(1-q)*-30}px)`})}
+  /* tracker */
+  const stepPos=sc.step<0?0:sc.step,prog=cl((Math.max(0,sc.step)+ (sc.step<0?0:u*.9))/4,0,1);$('#fl').style.width=(1640*prog)+'px';$('#rider').style.left=(20+1640*prog)+'px';sts.forEach((d,i)=>{d.className='st'+(i<sc.step||(sc.step===4&&lt>1)?' ok':i===sc.step?' now':'')});
+  /* captions */
+  const caps=sc.cap,tot=caps.reduce((a,c)=>a+c.length,0);let acc=0,ci=0;for(let i=0;i<caps.length;i++){if(u*tot>=acc)ci=i;acc+=caps[i].length}$('#cap').textContent=caps[ci];$('#cap').style.opacity=cl(lt/.3)*cl((seg.e-t)/.3+.2);
+  /* night */
+  sx.clearRect(0,0,1920,1080);if(night>0){for(const s of ST){sx.globalAlpha=night*(.35+.45*Math.abs(Math.sin(t*1.4+s.p)));sx.fillStyle=s.w?'#b14bff':'#ffffff';sx.beginPath();sx.arc(s.x,s.y,s.r,0,7);sx.fill()}sx.globalAlpha=1}
+  $('#cnt').style.opacity=sc.counts?fade:0;if(sc.counts){sc.counts.forEach((c,i)=>{const b=$('#c'+(i+1));b.textContent=Math.round(c[0]*eo((lt-sc.ct[i])/1.1));b.style.fontSize=(sc.cs||270)+'px';b.parentNode.style.opacity=cl((lt-sc.ct[i]+.3)/.4);$('#l'+(i+1)).textContent=c[1]})}
+  /* end */
+  const end=seg.id==='end';const sq=end?cl((lt-1.0)/.35):0;$('#stamp').style.opacity=sq;$('#stamp').style.transform=`rotate(-4deg) scale(${1+(1-eo((lt-1.0)/.4))*1.6})`;$('#stars').style.opacity=end?cl((lt-1.8)/.4):0;[...$('#stars').children].forEach((s,i)=>s.className=end&&lt>2.2+i*.28?'f':'');
+  $('#who').style.opacity=(seg.id==='intro'||end)?fo:0;$('#credit').style.opacity=end?cl((lt-2)/.5):0;
+};
+fetch('vo.json').then(r=>r.json()).then(async v=>{const K=1.1;T=v.timings.map((x,i)=>({id:x.id,a:i?x.start/K-.25:0,e:x.end/K}));T.forEach((s,i)=>s.b=i<T.length-1?T[i+1].a:v.duration/K+.6);window.DURATION=+(v.duration/K+.6).toFixed(2);await document.fonts.ready;renderAt(0);window.ready=true;
+ if(!location.search.includes('render')){const t0=performance.now();(function f(n){renderAt(((n-t0)/1000)%DURATION);requestAnimationFrame(f)})(t0)}});
+</script>
+</body>
+</html>

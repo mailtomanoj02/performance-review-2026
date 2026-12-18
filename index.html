@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order #2026: Manoj's year in review</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#07070a;--card:#15151a;--ink:#f5f5f7;--soft:#a1a1a6;--line:#2a2a31;--tomato:#5aa2ff;--basil:#0a9a55;--mustard:#ffd60a;--night:#000;--grad:linear-gradient(90deg,#4c9aff,#c06bff 55%,#ff5f7e);--serif:'Inter Tight',system-ui,sans-serif;--sans:'Inter Tight',system-ui,sans-serif;--mono:'Inter Tight',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:20px;line-height:1.5;-webkit-font-smoothing:antialiased;transition:background .8s,color .8s;overflow-x:hidden}
+body.night{background:#000;--card:#101014}
+header::before{content:"";position:absolute;left:50%;top:-10vh;width:min(1100px,100vw);height:70vh;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(120,90,255,.28),rgba(76,154,255,.10) 55%,transparent);pointer-events:none;z-index:-1}
+::selection{background:#0a6cff;color:#fff}
+.top{position:fixed;top:0;left:0;right:0;height:3px;z-index:50;background:var(--grad);transform-origin:0 50%;transform:scaleX(0)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:80px}
+.story{min-width:0}
+.rv{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.1,1)}
+.rv.on{opacity:1;transform:none}
+
+header{max-width:1240px;margin:0 auto;padding:11vh 28px 6vh;text-align:center}
+.ticket{display:inline-flex;gap:10px;align-items:center;font:600 14px var(--sans);color:var(--soft);background:var(--card);border-radius:99px;padding:9px 18px}
+.ticket i{width:8px;height:8px;border-radius:50%;background:var(--basil);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.7);opacity:.4}}
+h1{font-weight:800;font-size:clamp(54px,9.4vw,140px);line-height:.96;letter-spacing:-.05em;margin:30px auto 26px;max-width:10ch}
+h1 em,h2 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-right:.06em}
+.sub{font-size:clamp(20px,2.2vw,28px);line-height:1.3;max-width:34em;margin:0 auto;color:var(--soft);letter-spacing:-.01em}
+.sub b{color:var(--ink);font-weight:600}
+.by{margin-top:26px;font:400 15px var(--sans);color:var(--soft)}
+.film{margin-top:7vh;border-radius:32px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 40px 120px rgba(120,90,255,.22);position:relative}
+.film video{display:block;width:100%;aspect-ratio:16/9}
+.film span{position:absolute;left:20px;top:18px;font:600 13px var(--sans);color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);padding:7px 14px;border-radius:99px;pointer-events:none}
+
+.ch{padding:16vh 0 5vh}
+.step{display:inline-flex;align-items:center;gap:10px;font:600 15px var(--sans);color:var(--tomato);margin-bottom:20px}
+.step b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--tomato);color:#fff;font-size:14px;font-weight:600}
+h2{font-weight:800;font-size:clamp(42px,5.8vw,84px);line-height:.98;letter-spacing:-.045em;margin-bottom:30px;max-width:13ch}
+.story p{max-width:56ch;margin-bottom:22px;color:var(--soft)}
+.story p.big{font-size:clamp(24px,2.6vw,34px);font-weight:600;line-height:1.2;letter-spacing:-.025em;color:var(--ink)}
+.story p strong{color:var(--ink);font-weight:600}
+.when{font:600 14px var(--sans);color:var(--tomato);margin:54px 0 6px;display:block}
+h3{font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:-.035em;margin-bottom:12px}
+
+.bill{background:var(--card);border-radius:28px;padding:30px 30px 20px;margin:38px 0 10px;max-width:680px;font:500 16px/1.4 var(--sans);position:relative;transition:background .8s}
+.bill h4{font:600 13px var(--sans);letter-spacing:.02em;color:var(--soft);padding-bottom:10px}
+.bill li{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:11px 0;border-top:1px solid var(--line);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.bill.on li{opacity:1;transform:none}
+.bill li span:last-child{flex:none;font-size:13px;font-weight:600;color:#3ddc84;background:rgba(61,220,132,.14);padding:4px 11px;border-radius:99px;white-space:nowrap}
+.bill li.back span:last-child{color:#ff6b61;background:rgba(255,107,97,.15)}
+
+.log{margin:36px 0;max-width:680px;background:#15151a;border:1px solid #2a2a31;color:#f5f5f7;border-radius:28px;padding:22px 30px}
+.log div{padding:11px 0;display:grid;grid-template-columns:86px 1fr;gap:12px;border-top:1px solid #2a2a31;font-size:17px}
+.log time{font-weight:800;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.log .d{font:600 13px var(--sans);color:#a1a1a6;display:block;padding:12px 0 8px}
+
+aside{position:relative}
+.phone{position:sticky;top:7vh;width:320px;height:660px;border-radius:52px;background:#2a2a31;padding:10px;box-shadow:0 50px 120px rgba(120,90,255,.25),inset 0 0 0 2px #4a4a55;margin-top:16vh}
+.scr{height:100%;border-radius:42px;background:#0d0d11;color:#f5f5f7;overflow:hidden;display:flex;flex-direction:column}
+.scr .bar{display:flex;justify-content:space-between;padding:16px 26px 8px;font:600 13px var(--sans)}
+.map{height:190px;margin:0 12px;border-radius:24px;background:#1a1a21;position:relative;overflow:hidden;transition:background .8s}
+body.night .map{background:#101018}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+#route{fill:none;stroke:#3a3a44;stroke-width:5;stroke-linecap:round;stroke-dasharray:2 11}
+#done{fill:none;stroke:#5aa2ff;stroke-width:5;stroke-linecap:round}
+#rider{fill:#ff5f7e;stroke:#fff;stroke-width:3}
+.info{padding:18px 24px 0}
+.info small{font:600 12px var(--sans);color:#5aa2ff}
+.info b{display:block;font-size:30px;font-weight:800;line-height:1.02;letter-spacing:-.04em;margin:4px 0 8px;min-height:62px}
+.info p{font-size:14px;line-height:1.35;color:#a1a1a6;min-height:40px}
+.steps{padding:12px 24px;display:grid;gap:0}
+.steps div{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600;color:#55555f;padding:8px 0;position:relative;transition:color .4s}
+.steps i{width:20px;height:20px;border-radius:50%;border:2px solid #3a3a44;flex:none;display:grid;place-items:center;transition:.4s;background:#0d0d11;position:relative;z-index:1}
+.steps div:not(:last-child)::after{content:'';position:absolute;left:9px;top:28px;width:2px;height:16px;background:#2a2a31}
+.steps .ok{color:#f5f5f7}
+.steps .ok i{background:var(--basil);border-color:var(--basil)}
+.steps .ok i::before{content:'';width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+.steps .now{color:#5aa2ff}
+.steps .now i{border-color:#5aa2ff;box-shadow:0 0 0 5px rgba(90,162,255,.22);animation:pulse2 1.5s ease-in-out infinite}
+@keyframes pulse2{50%{box-shadow:0 0 0 9px rgba(10,108,255,0)}}
+
+#late{position:relative}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .8s;z-index:0}
+body.night #sky{opacity:1}
+.wrap,header,footer,.nums{position:relative;z-index:1}
+.nums{max-width:1240px;margin:0 auto;padding:5vh 28px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 28px 24px}
+.nums b{display:block;font-weight:800;font-size:clamp(44px,5.6vw,84px);letter-spacing:-.05em;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;padding-right:.05em;margin-bottom:8px}
+.nums span{font-size:16px;line-height:1.3;color:var(--soft);display:block}
+.nums h4{grid-column:1/-1;font:600 15px var(--sans);color:var(--tomato)}
+.bill,.nums div,.log{--mx:50%;--my:50%;background-image:radial-gradient(420px circle at var(--mx) var(--my),rgba(140,110,255,.16),transparent 60%)}
+h1 .w{display:inline-block;opacity:0;transform:translateY(.5em) rotate(4deg);filter:blur(12px);animation:wd .9s cubic-bezier(.2,.7,.1,1) forwards}
+@keyframes wd{to{opacity:1;transform:none;filter:none}}
+.log.rv div{opacity:0;transform:translateX(-18px);transition:opacity .5s,transform .5s}
+.log.rv.on div{opacity:1;transform:none}
+.cal{margin:44px 0 10px;max-width:700px}
+.cal .row{display:grid;grid-template-columns:44px repeat(31,1fr);gap:4px;align-items:center;margin-bottom:5px}
+.cal .row small{font:600 12px var(--sans);color:var(--soft)}
+.cal i{aspect-ratio:1;border-radius:50%;background:#1d1d24;transform:scale(0);transition:transform .5s cubic-bezier(.2,1.5,.4,1),box-shadow .3s}
+.cal.on i{transform:scale(1)}
+.cal i.n{background:linear-gradient(135deg,#4c9aff,#c06bff);box-shadow:0 0 12px rgba(150,110,255,.9);cursor:pointer}
+.cal i.s{background:#ff5f7e;box-shadow:0 0 12px rgba(255,95,126,.8);cursor:pointer}
+.cal.on i.n:hover,.cal.on i.s:hover{transform:scale(1.9)}
+.key{display:flex;gap:22px;flex-wrap:wrap;font:500 14px var(--sans);color:var(--soft);margin:14px 0 6px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:linear-gradient(135deg,#4c9aff,#c06bff)}
+.key i.s{background:#ff5f7e}
+#tip{min-height:30px;font:600 18px var(--sans);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){h1 .w,.log.rv div,.cal i{animation:none;opacity:1;transform:none;filter:none;transition:none}}
+@media(max-width:980px){.nums{grid-template-columns:1fr 1fr}}
+.counts{display:flex;gap:48px;flex-wrap:wrap;margin:34px 0}
+.counts b{display:block;font-weight:800;font-size:clamp(84px,11vw,160px);line-height:.9;letter-spacing:-.06em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;padding-right:.05em}
+.counts span{font:600 15px var(--sans);color:var(--soft)}
+.nights{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px;max-width:680px;font:500 15px/1.4 var(--sans);margin-top:20px}
+.nights div{padding:10px 0;border-top:1px solid var(--line);display:flex;gap:12px;color:var(--soft)}
+.nights time{color:var(--ink);font-weight:600;flex:none;width:58px}
+
+.total{display:flex;justify-content:space-between;font:800 22px var(--sans);letter-spacing:-.03em;border-top:1px solid var(--line);margin-top:4px;padding:18px 0 8px}
+.stamp{position:absolute;right:22px;top:20px;font:600 13px var(--sans);color:#fff;background:var(--basil);border-radius:99px;padding:6px 14px;transform:scale(.4);opacity:0;transition:transform .5s cubic-bezier(.2,1.6,.4,1),opacity .3s;transition-delay:1.2s;pointer-events:none}
+.bill.on .stamp{transform:none;opacity:1}
+.rate{margin:70px 0 20px}
+.stars{display:flex;gap:10px;margin-top:14px}
+.stars button{all:unset;cursor:pointer;font-size:58px;line-height:1;color:var(--line);transition:color .2s,transform .2s}
+.stars button.f{color:#ffb800}
+.stars button:hover{transform:scale(1.18)}
+.stars button:focus-visible{outline:2px solid var(--tomato);border-radius:6px}
+#thanks{font-size:28px;font-weight:800;letter-spacing:-.03em;min-height:44px;margin-top:10px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+footer{max-width:1240px;margin:0 auto;padding:60px 28px;font:400 13px var(--sans);color:var(--soft);text-align:center}
+
+@media(max-width:980px){.wrap{grid-template-columns:1fr}aside{display:none}body{font-size:18px}header{text-align:left}h1{margin-left:0}.sub{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.rv,.bill li{opacity:1;transform:none;transition:none}.stamp{transition:none}html{scroll-behavior:auto}.ticket i,.steps .now i{animation:none}}
+</style>
+</head>
+<body>
+<div class="top" id="top"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header>
+  <div class="ticket"><i></i>Order #2026 · placed 1 Jan · 1 engineer</div>
+  <h1>One year, told as <em>an order.</em></h1>
+  <p class="sub">Every order in our app makes the same journey: <b>received, prepared, checked, sent out, delivered.</b> My 2026 did too. This is that order, step by step.</p>
+  <p class="by">Manoj Sundaramoorthi · Consumer Ordering, apps and web · Foodhub</p>
+  <div class="film rv"><span>Watch the film · 2 min</span><video src="manoj-2026-review.mp4" controls preload="metadata" playsinline></video></div>
+</header>
+
+<section class="nums" aria-label="The year in numbers">
+  <h4 class="rv">The year in numbers</h4>
+  <div class="rv"><b data-n="222">0</b><span>days with work on record</span></div>
+  <div class="rv"><b data-n="620">0</b><span>release builds tagged</span></div>
+  <div class="rv"><b data-n="134">0</b><span>release requests raised</span></div>
+  <div class="rv"><b data-n="473">0</b><span>tickets closed</span></div>
+</section>
+
+<div class="wrap">
+<main class="story">
+
+<section class="ch" data-step="0" data-status="Order received" data-note="January. The ask comes in: keep customers ordering, and build what comes next.">
+  <div class="step rv"><b>1</b>Order received · January</div>
+  <h2 class="rv">It started with people being <em>thrown out.</em></h2>
+  <p class="big rv">In January customers were being logged out of the app for no reason. Nobody could say why.</p>
+  <p class="rv">A logged-out customer is a lost order, so this came first. I added logging to see what really happened to a session, followed the trail across web and app, and found the cause. The fix went out to the Beta and Native groups the same month. <strong>Customers stayed signed in.</strong></p>
+  <p class="rv">That set the pattern for the year: find the real cause, fix it properly, and carry the fix all the way to production myself.</p>
+  <ul class="bill"><h4>On the ticket</h4>
+    <li><span>Unexpected logout traced and fixed, web and app</span><span>done</span></li>
+    <li><span>Session logging so it can never hide again</span><span>done</span></li>
+    <li><span>App-kill and resume issue</span><span>done</span></li>
+  </ul>
+</section>
+
+<section class="ch" data-step="1" data-status="Preparing" data-note="February to December. The long part: building the things that did not exist yet.">
+  <div class="step rv"><b>2</b>Preparing · February to December</div>
+  <h2 class="rv">Then the kitchen <em>got busy.</em></h2>
+  <p class="big rv">Most of the year was spent building. Some of it took a week. Some of it took the whole summer.</p>
+
+  <span class="when rv">February to April</span>
+  <h3 class="rv">Menu V4</h3>
+  <p class="rv">Stores wanted more than one menu: breakfast, lunch, a late-night menu, each switching on by time of day. I built the new menu system for web, then the app, then added group ordering and reorder on top. Two Saturdays in February went into time slots that would not behave. In April, once we knew its weak points, I rebuilt it so that <strong>every store, old or new, runs on one menu structure.</strong></p>
+
+  <span class="when rv">June</span>
+  <h3 class="rv">Predict &amp; Win</h3>
+  <p class="rv">A prediction game inside the ordering app, with a hub of matches, score pickers and banners. It had a date it could not miss, the tournament itself. It went live on web and app in time, with a weekend of release work on 6 and 7 June.</p>
+
+  <span class="when rv">June to October</span>
+  <h3 class="rv">Pre-orders that respect the kitchen</h3>
+  <p class="rv">The app used to offer pickup times the kitchen could never meet. I wrote one calculation that understands prep time, the store's wait, later shifts and later days. It took five rounds to get every edge right. Now <strong>customers are only offered times that are real.</strong></p>
+
+  <span class="when rv">July to November</span>
+  <h3 class="rv">A franchise app with its own face</h3>
+  <p class="rv">An animated splash with the store's logo, a hero banner that plays video, video on menu categories, and a launch that drops you straight into your nearest store. Later I ported all of it back to the main line so it would not drift.</p>
+
+  <span class="when rv">September to December</span>
+  <h3 class="rv">Basket V2</h3>
+  <p class="rv">Basket and checkout were two screens. I merged them into one on mobile, behind a switch, matched feature by feature against the old basket, with its own test suite. It is in testing now and is the thing I most want to see live in 2027.</p>
+
+  <span class="when rv">Through the year</span>
+  <h3 class="rv">And the smaller plates</h3>
+  <ul class="bill"><h4>Also prepared</h4>
+    <li><span>Group ordering and reorder on Menu V4</span><span>live</span></li>
+    <li><span>Menus that stop taking orders when their schedule ends</span><span>live</span></li>
+    <li><span>Overnight shift schedules</span><span>done</span></li>
+    <li><span>Cart checked against the right menu in multi-menu stores</span><span>live</span></li>
+    <li><span>Menu V4 pre-order: only menus open at the order time</span><span>live</span></li>
+    <li><span>Per-item comments and instructions switch</span><span>live</span></li>
+    <li><span>Minimum order value for pickup</span><span>live</span></li>
+    <li><span>Order number on every receipt</span><span>live</span></li>
+    <li><span>Flash sale badge on the hero banner</span><span>live</span></li>
+    <li><span>Nearest takeaway on app launch</span><span>live</span></li>
+    <li><span>Second language for modifiers</span><span>in test</span></li>
+    <li><span>Foodhub Wallet redesign and transaction detail</span><span>in test</span></li>
+    <li><span>Menu polish: store header, add-on sheet, size grouping, faster open (about 30 items)</span><span>in test</span></li>
+    <li><span>Photo gallery with page-turn viewer</span><span>in test</span></li>
+    <li><span>Tab bar that hides on scroll</span><span>in test</span></li>
+    <li><span>Pay-by-link as one screen</span><span>in review</span></li>
+  </ul>
+</section>
+
+<section class="ch" data-step="1" data-status="Preparing" data-note="Behind the pass: the work no customer sees but every customer feels.">
+  <div class="step rv"><b>2</b>Preparing · behind the pass</div>
+  <h2 class="rv">The work <em>nobody sees.</em></h2>
+  <p class="big rv">A kitchen is judged on the plate, but it runs on what happens behind the pass.</p>
+  <p class="rv">The app was quietly saving its data twice. I changed it to save once, and only the fields it needs. Every app start used to create a login session whether it was needed or not; now it happens only when it is. A payment token was ending up in logs; it no longer does. And when Apple changed its build tools for iOS 27, <strong>five app lines stopped building until I fixed them.</strong></p>
+  <ul class="bill"><h4>Behind the pass</h4>
+    <li><span>Storage saved once instead of twice</span><span>in test</span></li>
+    <li><span>Login session only when needed, retries capped</span><span>live</span></li>
+    <li><span>Payment token removed from logs</span><span>live</span></li>
+    <li><span>Fake-order check that could be bypassed</span><span>closed</span></li>
+    <li><span>iOS 27 and Xcode 27 build fixes on five app lines</span><span>done</span></li>
+    <li><span>Purchase tracking fired once, not twice</span><span>live</span></li>
+    <li><span>Analytics for the top 50 sites</span><span>done</span></li>
+    <li><span>Test suite for Basket V2, regression tests with fixes</span><span>done</span></li>
+    <li><span>Store-level styling system, so one store can be restyled alone</span><span>in review</span></li>
+    <li><span>Rendering speed-up for shared components</span><span>in review</span></li>
+    <li><span>Test coverage drive</span><span>ongoing</span></li>
+    <li><span>App build skill, so anyone on the team can start a build</span><span>done</span></li>
+    <li><span>React Navigation 7 and React Native upgrade groundwork</span><span>in review</span></li>
+    <li><span>Team rules and knowledge pages for AI-assisted coding</span><span>done</span></li>
+  </ul>
+</section>
+
+<section class="ch" data-step="2" data-status="Quality check" data-note="When something breaks in production, it has to be fixed before anything else moves.">
+  <div class="step rv"><b>3</b>Quality check</div>
+  <h2 class="rv">One Saturday night, Safari <em>stopped taking orders.</em></h2>
+  <p class="big rv">Seventeen blocker-level problems came to me this year. This is the one I remember.</p>
+  <p class="rv">On Saturday 10 October, customers on Safari got stuck on a loading spinner after refreshing the menu. They could not add anything. They could not check out.</p>
+  <div class="log rv">
+    <span class="d">Saturday 10 October</span>
+    <div><time>22:16</time><span>Confirmed. Safari users are stuck and orders are blocked.</span></div>
+    <div><time>22:31</time><span>Cause found: the menu was being saved twice and Safari ran out of room.</span></div>
+    <div><time>22:58</time><span>Fix written and prepared for all four live release lines.</span></div>
+    <div><time>23:54</time><span>First test release published.</span></div>
+    <span class="d">Sunday 11 October</span>
+    <div><time>00:19</time><span>A second fix, so that nobody would lose a basket they had already filled.</span></div>
+    <div><time>09:29</time><span>Release requests raised for every live group.</span></div>
+  </div>
+  <p class="rv">Safari customers could order again. And in November I removed the double saving completely, so <strong>it cannot come back.</strong></p>
+  <ul class="bill"><h4>Also caught at the pass</h4>
+    <li><span>Blank screen when choosing a menu category</span><span>same day</span></li>
+    <li><span>App turned blank after adding an item</span><span>fixed</span></li>
+    <li><span>Apple Pay left the page frozen</span><span>fixed</span></li>
+    <li><span>Crashes on menu and checkout</span><span>fixed</span></li>
+    <li><span>Mandatory add-ons could be skipped</span><span>fixed</span></li>
+    <li><span>Social login returned to the wrong page</span><span>fixed at 01:40</span></li>
+    <li><span>A franchise client's ordering flow: about 20 fixes in five weeks</span><span>stable</span></li>
+    <li><span>Breakfast menu disappearing; items wrongly shown unavailable</span><span>fixed</span></li>
+  </ul>
+</section>
+
+<section class="ch" data-step="2" data-status="Quality check" data-note="One dish came back. That is part of the story too.">
+  <div class="step rv"><b>3</b>Quality check · sent back</div>
+  <h2 class="rv">One dish <em>came back.</em></h2>
+  <p class="big rv">Not everything I served this year stayed on the table.</p>
+  <p class="rv">In May I redesigned the payment section. In June it had to come out. I rolled it back across four live lines in a single day, and took the lesson with me: risky screens now ship behind a switch. Basket V2 was built that way from its first line.</p>
+  <ul class="bill"><li class="back"><span>Payment section redesign</span><span>sent back, rolled back in a day</span></li></ul>
+</section>
+
+<section class="ch" data-step="3" data-status="Out for delivery" data-note="Halfway through the year, one job quietly became three.">
+  <div class="step rv"><b>4</b>Out for delivery · the job grew</div>
+  <h2 class="rv">One job <em>became three.</em></h2>
+  <p class="big rv">I started the year as a developer. I am ending it as a developer, the release owner and the team's main reviewer.</p>
+  <p class="rv">Nobody announced it. The releases needed an owner in July, so I took them. The team grew in August, so the reviews came to me. By November I was reviewing more in one month than in the <strong>whole first half of the year</strong>, while still building my own features.</p>
+  <div class="log rv">
+    <div><time>Jan</time><span>Developer. Build features, fix bugs.</span></div>
+    <div><time>Jul</time><span>+ Release owner. Every web release, every live group.</span></div>
+    <div><time>Aug</time><span>+ Reviewer. Most of the team's code before it ships.</span></div>
+    <div><time>Oct</time><span>+ First call when production breaks.</span></div>
+    <div><time>Nov</time><span>+ Films and web pages for marketing.</span></div>
+  </div>
+</section>
+
+<section class="ch" data-step="3" data-status="Out for delivery" data-note="Built is not shipped. From July, getting it out of the door was my job too.">
+  <div class="step rv"><b>4</b>Out for delivery</div>
+  <h2 class="rv">Cooking it is half. <em>Someone has to deliver.</em></h2>
+  <p class="big rv">From July I was also the one who shipped it.</p>
+  <p class="rv">Web releases for three variants became mine: tagging each build for testing and pre-production, raising the release request for every live group, preparing the app builds for the stores. That happened on <strong>73 days of the year</strong>. One app release in September ran from two in the morning until after five.</p>
+  <p class="rv">I also changed how fixes travel. An over-the-air update used to go to everyone. Now it can go to one store or one franchise, so a small fix carries a small risk.</p>
+  <h3 class="rv">Customer apps automation</h3>
+  <p class="rv">Every customer app reaches the App Store and Play Store through an automation pipeline owned by another team. When it failed, releases stopped, so I went in and fixed it: screenshot uploads that failed silently, submissions that went in before uploads had finished, iOS and Android signing, dependency download failures, and splash screens for four device sizes.</p>
+  <ul class="bill"><h4>Out of the door</h4>
+    <li><span>Release owner for client web, franchise web and franchise builds</span><span>73 days</span></li>
+    <li><span>Release requests for every live group</span><span>all year</span></li>
+    <li><span>App release lines prepared for the stores</span><span>6 versions</span></li>
+    <li><span>Over-the-air updates targeted to one store</span><span>live</span></li>
+    <li><span>Customer apps automation: store uploads made reliable</span><span>fixed</span></li>
+    <li><span>Customer apps automation: iOS and Android signing</span><span>fixed</span></li>
+    <li><span>Customer apps automation: splash assets, four device sizes</span><span>added</span></li>
+  </ul>
+</section>
+
+<section class="ch" data-step="3" data-status="Out for delivery" data-note="Not every delivery was mine. Some of the year went to other people's orders.">
+  <div class="step rv"><b>4</b>Out for delivery · other people's orders</div>
+  <h2 class="rv">Some of it was <em>not my order at all.</em></h2>
+  <p class="big rv">From August, most of the team's code came past me before it shipped.</p>
+  <p class="rv">I reviewed the work of <strong>25 colleagues</strong>. In November alone I reviewed more than in the first half of the year combined. I raised access and onboarding requests for people joining, and wrote up stories and tasks so others could pick them up.</p>
+  <p class="rv">And in November, marketing needed films. So for a week I was a film crew: I wrote, directed and cut eight short promo films, and rebuilt two pages of the company website as scroll-driven 3D stories.</p>
+  <ul class="bill"><h4>For someone else's table</h4>
+    <li><span>Code reviewed for colleagues</span><span>25 people</span></li>
+    <li><span>Promo films: The Bouncer, The Will, Amnesia and five more</span><span>8 films</span></li>
+    <li><span>Website: mobile app page and online ordering page in 3D</span><span>2 pages live</span></li>
+    <li><span>Product page prototypes</span><span>14 versions</span></li>
+  </ul>
+</section>
+
+<section class="ch" id="late" data-step="3" data-status="Arriving late" data-night="1" data-note="Some orders arrive after closing time. So did some of this one.">
+  <div class="step rv"><b>4</b>Out for delivery · after closing time</div>
+  <h2 class="rv">Some deliveries happen <em>at night.</em></h2>
+  <p class="big rv">I did not plan these. They are simply what the records show.</p>
+  <div class="counts">
+    <div class="rv"><b data-n="33">0</b><span>nights</span></div>
+    <div class="rv"><b data-n="9">0</b><span>Saturdays</span></div>
+    <div class="rv"><b data-n="6">0</b><span>Sundays</span></div>
+  </div>
+  <p class="rv">Counted only from timestamps on code, reviews and releases between 9 pm and 6 am, and on weekends. Help given on calls and in chat left no record, so the true number is higher.</p>
+  <h3 class="rv">The whole year, one dot per day</h3>
+  <div class="key rv"><span><i></i>worked past 9 pm</span><span><i class="s"></i>worked a Saturday or Sunday</span></div>
+  <div class="cal" id="cal"></div>
+  <div id="tip" aria-live="polite">Hover a bright dot to see what kept me up.</div>
+  <div class="nights rv" id="nights"></div>
+</section>
+
+<section class="ch" id="end" data-step="4" data-status="Delivered" data-note="18 December. Everything on the ticket, accounted for.">
+  <div class="step rv"><b>5</b>Delivered · 18 December</div>
+  <h2 class="rv">Order #2026, <em>delivered.</em></h2>
+  <p class="big rv">Here is the whole bill, so nothing is forgotten.</p>
+  <ul class="bill" id="final"><div class="stamp">DELIVERED</div><h4>Order #2026 · itemised</h4>
+    <li><span>Menu V4, web and app</span><span>served</span></li>
+    <li><span>Predict &amp; Win</span><span>served</span></li>
+    <li><span>Prep-time aware pre-orders</span><span>served</span></li>
+    <li><span>Franchise brand app features</span><span>served</span></li>
+    <li><span>Multi-menu cart and V4 pre-order</span><span>served</span></li>
+    <li><span>14 smaller features</span><span>served</span></li>
+    <li><span>Basket V2, Wallet, menu polish</span><span>plating</span></li>
+    <li><span>Storage, start-up, security, tests, upgrades</span><span>served</span></li>
+    <li><span>17 blocker-level problems, 12 closed</span><span>handled</span></li>
+    <li><span>The Safari weekend</span><span>handled</span></li>
+    <li><span>A franchise client stabilised</span><span>handled</span></li>
+    <li><span>One job became three</span><span>grew</span></li>
+    <li><span>Releases owned</span><span>73 days</span></li>
+    <li><span>Targeted over-the-air updates</span><span>served</span></li>
+    <li><span>Customer apps automation support</span><span>served</span></li>
+    <li><span>Reviews for 25 colleagues</span><span>served</span></li>
+    <li><span>8 promo films, 2 website pages</span><span>on the house</span></li>
+    <li><span>33 nights, 9 Saturdays, 6 Sundays</span><span>on the house</span></li>
+    <li class="back"><span>Payment section redesign</span><span>sent back</span></li>
+    <div class="total"><span>TOTAL</span><span>1 year, delivered</span></div>
+  </ul>
+  <div class="rate rv">
+    <h3>Rate this order</h3>
+    <div class="stars" id="stars" role="group" aria-label="Rate this order out of five"></div>
+    <div id="thanks" aria-live="polite"></div>
+  </div>
+  <p class="rv">For 2027 I would like a bigger order: take Basket V2 live and measure it, finish the framework upgrades, and make releases something any engineer on the team can run.</p>
+</section>
+</main>
+
+<aside>
+  <div class="phone"><div class="scr">
+    <div class="bar"><span id="clk">11:00</span><span>Order #2026</span></div>
+    <div class="map"><svg viewBox="0 0 300 190" preserveAspectRatio="none"><path id="route" d="M24 160 C70 160 60 110 110 108 S150 40 200 60 S250 120 278 34"/><path id="done" d="M24 160 C70 160 60 110 110 108 S150 40 200 60 S250 120 278 34"/><circle cx="278" cy="34" r="7" fill="#1f7a4d"/><circle id="rider" r="9"/></svg></div>
+    <div class="info"><small id="pm">January</small><b id="ps">Order received</b><p id="pn"></p></div>
+    <div class="steps" id="steps"><div><i></i>Received</div><div><i></i>Preparing</div><div><i></i>Quality check</div><div><i></i>Out for delivery</div><div><i></i>Delivered</div></div>
+  </div></div>
+</aside>
+</div>
+<footer>Every figure on this page is taken from code, release and ticket records for 1 January to 18 December 2026.</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const NIGHTS=[['19 Jan','Review of a teammate\'s fix'],['31 Jan','Release configuration'],['11 Feb','Pre-order fixes'],['3 Apr','Web release, 23:09'],['7 Apr','App release fixes'],['3 Jun','Menu fix'],['8 Jun','App release, past midnight'],['7 Jul','Menu video'],['13 Jul','Code review'],['16 Jul','Migration fix'],['22 Jul','Tests'],['6 Aug','Performance work'],['12 Sep','App release, 02:15 to 05:17'],['24 Sep','Cart fix and release'],['7 Oct','Release tooling'],['10 Oct','The Safari incident'],['14 Oct','Login fix, 01:40'],['27 Oct','Release'],['11 Nov','Storage work'],['12 Nov','Storage work, to 02:07'],['16 Nov','Storage work'],['19 Nov','Build fix, past midnight'],['23 Nov','Late session'],['24 Nov','Late session'],['25 Nov','Late session'],['27 Nov','Promo films, past midnight'],['28 Nov','Promo films'],['30 Nov','Release'],['1 Dec','Promo film'],['8 Dec','Code review'],['11 Dec','Late session'],['16 Dec','Late session'],['17 Dec','Late session, past midnight']];
+$('#nights').innerHTML=NIGHTS.map(n=>`<div><time>${n[0]}</time><span>${n[1]}</span></div>`).join('');
+$$('.bill').forEach(b=>[...b.querySelectorAll('li')].forEach((li,i)=>li.style.transitionDelay=Math.min(i*.06,.9)+'s'));
+
+/* hero words */
+(function(){const h=document.querySelector('h1');let i=0;(function walk(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const s=document.createElement('span');s.className='w';s.textContent=t;s.style.animationDelay=(i++*.11)+'s';f.append(s)});c.replaceWith(f)}else walk(c)})})(h)})();
+/* cursor glow on cards */
+addEventListener('pointermove',e=>{const t=e.target.closest&&e.target.closest('.bill,.nums div,.log');if(!t)return;const r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+$$('.log').forEach(l=>[...l.querySelectorAll('div')].forEach((d,i)=>d.style.transitionDelay=(.25+i*.28)+'s'));
+/* year calendar */
+(function(){const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],L=[31,28,31,30,31,30,31,31,30,31,30,31];
+ const N={};NIGHTS.forEach(n=>{const p=n[0].split(' ');N[p[1]+p[0]]=n[1]});
+ const W={Jan10:'Saturday: release work',Feb14:'Saturday: pre-order time slots',Feb21:'Saturday: pre-order time slots',Mar21:'Saturday: upgrade work',Jun6:'Saturday: Predict & Win release',Jul25:'Saturday: franchise app',Oct10:'Saturday: the Safari incident',Nov28:'Saturday: promo films',Dec12:'Saturday: wallet and menu review',Feb1:'Sunday: release configuration',Jun7:'Sunday: Predict & Win release',Jul26:'Sunday: franchise app',Sep13:'Sunday: app release, 02:15 to 05:17',Oct11:'Sunday: Safari fix released',Nov29:'Sunday: promo films'};
+ let h='',k=0;M.forEach((m,mi)=>{h+='<div class="row"><small>'+m+'</small>';for(let d=1;d<=31;d++){if(d>L[mi]){h+='<span></span>';continue}if(mi===11&&d>18){h+='<i style="opacity:.3"></i>';continue}const id=m+d,w=W[id],n=N[id];h+='<i class="'+(w?'s':n?'n':'')+'" style="transition-delay:'+(k++*.004).toFixed(3)+'s"'+(w||n?' data-t="'+d+' '+m+' · '+(w||n)+'" tabindex="0"':'')+'></i>'}h+='</div>'});
+ const c=$('#cal');c.innerHTML=h;const tip=$('#tip'),show=e=>{const t=e.target.dataset&&e.target.dataset.t;if(t)tip.textContent=t};c.addEventListener('pointerover',show);c.addEventListener('focusin',show);c.addEventListener('click',show)})();
+/* reveal, bills, counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');const b=e.target.querySelector&&e.target.querySelector('[data-n]');if(b&&!b.done){b.done=1;const n=+b.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1300);b.textContent=Math.round(n*(1-Math.pow(1-p,4)));p<1&&requestAnimationFrame(f)})(t0)}io.unobserve(e.target)}),{threshold:0,rootMargin:'0px 0px -6% 0px'});
+$$('.rv,.bill,.cal').forEach(e=>io.observe(e));
+
+/* phone tracker follows the chapter in view */
+const chs=$$('.ch'),steps=$$('#steps div'),MONTHS=['January','February to December','Behind the pass','Quality check','Sent back','The job grew','July to December','Other people\'s orders','After closing time','18 December'];
+function setChapter(i){const c=chs[i],s=+c.dataset.step;$('#ps').textContent=c.dataset.status;$('#pn').textContent=c.dataset.note;$('#pm').textContent=MONTHS[i];steps.forEach((d,j)=>{d.className=j<s||s===4?'ok':j===s?'now':''});document.body.classList.toggle('night',!!c.dataset.night)}
+let cur=-1;
+const route=$('#done'),len=route.getTotalLength(),rider=$('#rider');route.style.strokeDasharray=len;
+function onScroll(){const max=document.documentElement.scrollHeight-innerHeight,p=Math.max(0,Math.min(1,scrollY/max));$('#top').style.transform=`scaleX(${p})`;
+ let i=0;chs.forEach((c,j)=>{if(c.getBoundingClientRect().top<innerHeight*.55)i=j});if(i!==cur){cur=i;setChapter(i)}
+ const first=chs[0].offsetTop,q=Math.max(0,Math.min(1,(scrollY-first+innerHeight*.5)/(chs[chs.length-1].offsetTop-first)));route.style.strokeDashoffset=len*(1-q);const pt=route.getPointAtLength(len*q);rider.setAttribute('cx',pt.x);rider.setAttribute('cy',pt.y);
+ const min=660+p*907;$('#clk').textContent=String(Math.floor(min/60)%24).padStart(2,'0')+':'+String(Math.floor(min%60)).padStart(2,'0')}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+/* night sky */
+(function(){const c=$('#sky'),x=c.getContext('2d');let W,H,st=[];const rnd=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(11);
+ function build(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);st=[...Array(140)].map((_,i)=>({x:rnd()*W,y:rnd()*H,r:i<33?2.2:rnd()*1.1+.3,p:rnd()*6,warm:i<33}))}
+ function draw(t){x.clearRect(0,0,W,H);if(document.body.classList.contains('night')){for(const s of st){x.globalAlpha=.35+.45*Math.abs(Math.sin(t/900+s.p));x.fillStyle=s.warm?'#b14bff':'#ffffff';x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}}x.globalAlpha=1;if(!reduce)requestAnimationFrame(draw)}
+ build();addEventListener('resize',build);requestAnimationFrame(draw)})();
+
+/* rate this order */
+const stars=$('#stars'),SAY=['','I will take the feedback.','Room to grow. Noted.','Fair. I will earn the next one.','Thank you. One more next year.','Thank you. Same again in 2027, but bigger.'];
+stars.innerHTML=[1,2,3,4,5].map(n=>`<button type="button" aria-label="${n} star${n>1?'s':''}">★</button>`).join('');
+const sb=$$('#stars button');const paint=n=>sb.forEach((b,i)=>b.classList.toggle('f',i<n));let picked=0;
+sb.forEach((b,i)=>{b.addEventListener('mouseenter',()=>paint(i+1));b.addEventListener('mouseleave',()=>paint(picked));b.addEventListener('click',()=>{picked=i+1;paint(picked);$('#thanks').textContent=SAY[picked]})});
+</script>
+</body>
+</html>
